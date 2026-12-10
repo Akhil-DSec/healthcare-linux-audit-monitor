@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-09T20:11:13.405331+00:00",
+  "dataset": "normal_week",
+  "events_analyzed": 206,
+  "alerts_total": 2,
+  "alerts_by_severity": {
+    "High": 2
+  },
+  "alerts_by_rule": {
+    "R1_AFTER_HOURS_PHI": 2
+  },
+  "critical_alerts": 0,
+  "alerts": [
+    {
+      "id": 1,
+      "rule_id": "R1_AFTER_HOURS_PHI",
+      "severity": "High",
+      "title": "After-hours PHI access",
+      "detail": "asmith (Physician) accessed PHI outside assigned shift 08:00-18:00.",
+      "timestamp": "2026-12-03T23:10:00+00:00",
+      "username": "asmith",
+      "uid": 1002,
+      "evidence": "/srv/phi/patients/PAT-0004/record.txt",
+      "status": "open",
+      "hipaa_citations": [
+        "45 CFR 164.312(b)",
+        "45 CFR 164.312(a)(1)",
+        "45 CFR 164.308(a)(1)(ii)(D)"
+      ]
+    },
+    {
+      "id": 2,
+      "rule_id": "R1_AFTER_HOURS_PHI",
+      "severity": "High",
+      "title": "After-hours PHI access",
+      "detail": "asmith (Physician) accessed PHI outside assigned shift 08:00-18:00.",
+      "timestamp": "2026-12-06T22:40:00+00:00",
+      "username": "asmith",
+      "uid": 1002,
+      "evidence": "/srv/phi/patients/PAT-0011/record.txt",
+      "status": "open",
+      "hipaa_citations": [
+        "45 CFR 164.312(b)",
+        "45 CFR 164.312(a)(1)",
+        "45 CFR 164.308(a)(1)(ii)(D)"
+      ]
+    }
+  ],
+  "fim": {
+    "root": "data/fim_root",
+    "baseline_files": 14,
+    "current_files": 14,
+    "changes": []
+  }
+}

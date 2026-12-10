@@ -1,0 +1,52 @@
+{
+  "1001": {
+    "username": "jdoe",
+    "name": "J. Doe",
+    "role": "Registered Nurse",
+    "status": "active",
+    "shift_start": "07:00",
+    "shift_end": "19:00"
+  },
+  "1002": {
+    "username": "asmith",
+    "name": "A. Smith",
+    "role": "Physician",
+    "status": "active",
+    "shift_start": "08:00",
+    "shift_end": "18:00",
+    "on_call": true
+  },
+  "1003": {
+    "username": "bwilson",
+    "name": "B. Wilson",
+    "role": "Billing Specialist",
+    "status": "active",
+    "shift_start": "09:00",
+    "shift_end": "17:00"
+  },
+  "1004": {
+    "username": "kchen",
+    "name": "K. Chen",
+    "role": "Systems Administrator",
+    "status": "active",
+    "shift_start": "08:00",
+    "shift_end": "17:00"
+  },
+  "1005": {
+    "username": "mlee",
+    "name": "M. Lee",
+    "role": "Registered Nurse",
+    "status": "terminated",
+    "terminated_on": "2026-11-28",
+    "shift_start": "07:00",
+    "shift_end": "19:00"
+  },
+  "1006": {
+    "username": "rpatel",
+    "name": "R. Patel",
+    "role": "Radiology Technician",
+    "status": "active",
+    "shift_start": "07:00",
+    "shift_end": "15:00"
+  }
+}

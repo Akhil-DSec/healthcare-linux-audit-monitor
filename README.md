@@ -143,6 +143,6 @@ Full detail: [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
 
 ## Contact
 
-- Author: Akhil Bade
+- Author: Akhil Reddy Bade
 - Email: akhil.cyg@gmail.com
 - License: MIT — see [LICENSE](LICENSE)
